@@ -1,4 +1,4 @@
-### Welcome to the Lous wiki! a new api gateway for both Web and service. 
+### Welcome to the Lous wiki! A new api gateway for both Web and service. 
 
 The project of lous provide a configurable ,annotation-based api gateway for your application, you can configure Privilege check, data pre|post handle in on your application APIs. 
 
